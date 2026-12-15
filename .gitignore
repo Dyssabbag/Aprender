@@ -1,0 +1,12 @@
+# Estado da janela do Obsidian (muda toda vez que você abre ou fecha uma nota)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Código dos plugins: é baixado de novo pelo próprio Obsidian.
+# Versionamos só manifest.json (qual plugin/versão) e data.json (suas configurações).
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/plugins/*/obsidian_askpass.sh
+
+# Lixeira do Obsidian
+.trash/
