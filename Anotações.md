@@ -83,3 +83,14 @@
   </ul>
 </nav>
 ```
+
+## HTML: imagens
+
+- `<img src="caminho" alt="descrição">`: mostra uma imagem. Não tem tag de fechar.
+- `src` (*source*): onde está o arquivo da imagem.
+- `alt` (texto alternativo): descreve a imagem. Aparece se a imagem não carregar e é lido em voz alta pelo leitor de tela de pessoas cegas. Sempre colocar.
+- Caminho relativo: parte da pasta onde o `.html` está.
+  - `imagens/banda.svg` = "entre na pasta `imagens` e pegue `banda.svg`".
+  - O nome tem que ser igual ao do arquivo, com a extensão (`.jpg`, `.png`, `.svg`).
+- Também dá para usar um endereço da internet no `src` (`https://...`), mas aí a imagem depende daquele site continuar no ar.
+- Organização: guardar as imagens numa pasta `imagens/` ao lado do `index.html`.
