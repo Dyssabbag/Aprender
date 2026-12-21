@@ -32,3 +32,16 @@ footer a {
   background-color: #ffe08a;
   padding: 8px;
 }
+
+#shows {
+  font-weight: bold;
+}
+
+.esgotado {
+  color: gray;
+  font-weight: bold;
+}
+
+nav a {
+  color: #c2186b;
+}
