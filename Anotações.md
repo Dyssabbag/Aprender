@@ -204,3 +204,15 @@ seletor {
 - Vários seletores na mesma regra, separados por vírgula: `th, td { }` = vale para os `th` E para os `td`.
   - Cuidado: vírgula ≠ espaço. `footer a` = links dentro do footer; `footer, a` = o footer E todos os links.
 - Dois valores no padding/margin: `padding: 8px 16px;` → 8px em cima e embaixo, 16px nos lados.
+
+## CSS: layout
+
+- Por padrão, quase toda caixa (`p`, `h1`, `section`, `li`...) ocupa a linha inteira, e a próxima vai para baixo.
+- `display: flex;` → coloca os FILHOS diretos da caixa lado a lado, numa linha. Vai na caixa de fora (no `ul`), não nos itens (`li`).
+  - `gap: 24px;` → espaço entre os filhos.
+  - `justify-content:` → onde os filhos ficam na linha: `flex-start` (esquerda, padrão), `center`, `flex-end` (direita), `space-between` (espalhados, com o espaço sobrando no meio).
+- Centralizar um bloco na página:
+  - `max-width: 800px;` → a caixa cresce até 800px, nunca mais. Em telas menores, encolhe junto.
+  - `margin: 0 auto;` → 0 em cima e embaixo, `auto` nos lados: o navegador divide o espaço que sobra igualmente entre esquerda e direita.
+- `text-align: center` centraliza o TEXTO dentro da caixa; `margin: 0 auto` centraliza a CAIXA dentro da página.
+- O `ul` já vem com `padding-left` (é o espaço das bolinhas). Sem bolinhas, tirar com `padding: 0`.
