@@ -94,3 +94,31 @@
   - O nome tem que ser igual ao do arquivo, com a extensão (`.jpg`, `.png`, `.svg`).
 - Também dá para usar um endereço da internet no `src` (`https://...`), mas aí a imagem depende daquele site continuar no ar.
 - Organização: guardar as imagens numa pasta `imagens/` ao lado do `index.html`.
+
+## HTML: meta e tags semânticas
+
+- `<meta>`: fica no `<head>`. É um recado sobre a página para o navegador ou o Google; não aparece na tela.
+  - `<meta charset="UTF-8">`: diz qual tabela de letras usar (a UTF-8 tem os acentos). Sem ela, "São" pode virar "SÃ£o".
+- Tag semântica: diz O QUE o conteúdo é, não COMO ele aparece. Não muda nada na tela, mas ajuda leitores de tela, o Google e o CSS.
+- Blocos da página:
+  - `<header>`: o topo da página (logo, menu).
+  - `<nav>`: o menu de navegação.
+  - `<main>`: o conteúdo principal. Só um por página.
+  - `<section>`: um bloco do conteúdo, com um assunto só. Normalmente começa com um título (`<h2>`).
+  - `<footer>`: o rodapé (direitos autorais, contatos rápidos).
+- O `id` pode ir no bloco inteiro: `<section id="shows">`. Assim o link `#shows` leva para a seção toda.
+
+```html
+<body>
+  <header>
+    <nav>...</nav>
+  </header>
+  <main>
+    <section id="shows">
+      <h2>Próximos shows</h2>
+      ...
+    </section>
+  </main>
+  <footer>...</footer>
+</body>
+```
