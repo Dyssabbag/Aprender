@@ -163,3 +163,19 @@ seletor {
 - `padding: 16px;` = 16px nos quatro lados.
 - O navegador já coloca margens sozinho em várias tags (`body`, `h1`, `p`, `ul`...). Dá para ver e mudar com `margin: 0;`.
 - F12 → Elementos → clicar numa tag: o desenho da caixa mostra o conteúdo (azul), o padding (verde) e a margin (laranja).
+
+## CSS: a última regra vence
+
+- Se duas linhas mudam a mesma coisa, vale a que vem DEPOIS.
+  - `padding: 16px; padding-top: 8px;` → em cima fica 8px, nos outros lados 16px.
+
+## CSS: seletores
+
+- Seletor de tag: `p { }` → todos os `<p>`.
+- Seletor de descendente: `footer a { }` → só os `<a>` que estão DENTRO de um `<footer>`. O espaço entre os dois nomes quer dizer "dentro de".
+- Classe: um nome que eu dou para escolher tags específicas.
+  - No HTML: `<p class="lancamento">` (atributo `class`).
+  - No CSS: `.lancamento { }` (com ponto na frente).
+  - Diferente do `id`, a mesma classe pode ser usada em várias tags.
+  - Uma tag pode ter várias classes, separadas por espaço: `class="lancamento grande"`.
+- Links não herdam a cor do pai: o navegador já dá cor própria a eles. Para mudar, precisa de uma regra que pegue o `a`.
