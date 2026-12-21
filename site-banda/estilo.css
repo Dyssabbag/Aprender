@@ -44,4 +44,20 @@ footer a {
 
 nav a {
   color: #c2186b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+}
+
+h1 {
+  font-size: 56px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
 }

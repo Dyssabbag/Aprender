@@ -179,3 +179,17 @@ seletor {
   - Diferente do `id`, a mesma classe pode ser usada em várias tags.
   - Uma tag pode ter várias classes, separadas por espaço: `class="lancamento grande"`.
 - Links não herdam a cor do pai: o navegador já dá cor própria a eles. Para mudar, precisa de uma regra que pegue o `a`.
+
+## CSS: id como seletor
+
+- `#nome { }` pega a tag com `id="nome"`. Tudo dentro dela herda o estilo.
+- Junto com descendente: `#shows a { }` = só os links dentro da seção shows.
+
+## CSS: texto
+
+- `font-size: 56px;` → tamanho da letra.
+- `font-weight: bold;` → negrito (`normal` tira o negrito).
+- `text-align: center;` → alinha o texto: `left`, `center`, `right`. Alinha o que está DENTRO da caixa.
+- `text-decoration: none;` → tira o sublinhado (dos links, por exemplo). `underline` coloca.
+- `list-style: none;` → tira as bolinhas ou os números de uma lista. Vai no `ul`/`ol`, não no `li`.
+- Posso escrever duas regras para a mesma tag (ex.: dois `h1 { }`): o navegador junta as duas. Se mudarem a mesma propriedade, vale a que vem depois. Melhor manter tudo de uma tag numa regra só.
