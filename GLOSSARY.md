@@ -31,7 +31,7 @@ Uma vez em que a banda toca ao vivo, numa data e num lugar marcados.
 _Avoid_: Evento, gig, apresentação (essa palavra já é a **Apresentação** da banda)
 
 **Calendário**:
-A lista dos **Shows** da banda, que fica dentro de **Início**.
+A lista dos próximos **Shows** da banda, que fica dentro de **Início**. Um **Show** que já passou sai do **Calendário**.
 _Avoid_: Agenda, tour
 
 ### Loja
