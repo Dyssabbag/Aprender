@@ -12,3 +12,13 @@
 - `<h1>`: título principal (só um por página).
 - `<p>`: parágrafo.
 - Indentação (os espaços) é só para eu ler melhor: tag dentro de tag vai mais para a direita.
+
+## HTML: links e subtítulos
+
+- `<h2>`: subtítulo (abaixo do `<h1>`). Existem até `<h6>`, cada um menos importante.
+- Link: `<a href="destino">texto clicável</a>`. O `href` diz para onde vai; o texto entre as tags é o que aparece.
+- Tipos de destino no `href`:
+  - Site: `https://www.instagram.com/usuario`
+  - Email: `mailto:contato@exemplo.com` (abre o programa de email)
+  - WhatsApp: `https://wa.me/5511900000000` (55 = Brasil, 11 = DDD, depois o número, só dígitos)
+- Uma tag pode ficar dentro do texto de outra: `<p>Email: <a href="...">...</a></p>`.
