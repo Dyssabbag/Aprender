@@ -22,3 +22,24 @@
   - Email: `mailto:contato@exemplo.com` (abre o programa de email)
   - WhatsApp: `https://wa.me/5511900000000` (55 = Brasil, 11 = DDD, depois o número, só dígitos)
 - Uma tag pode ficar dentro do texto de outra: `<p>Email: <a href="...">...</a></p>`.
+
+## HTML: abrir link em outra aba
+
+- `target="_blank"` no `<a>`: o link abre numa aba nova e o meu site continua aberto.
+  - Ex.: `<a href="https://www.instagram.com/usuario" target="_blank">Instagram</a>`
+- Sem `target`: abre na mesma aba (padrão).
+- Usar em links para fora do site (Instagram, TikTok, YouTube). Não precisa em `mailto:` e `wa.me`.
+
+## HTML: listas
+
+- `<ul>`: lista sem ordem (com bolinhas).
+- `<ol>`: lista numerada (1, 2, 3...), quando a ordem importa.
+- `<li>`: cada item, sempre dentro de `<ul>` ou `<ol>`.
+- Dentro de um `<li>` pode ter texto e outras tags, como `<a>`.
+
+```html
+<ul>
+  <li>Primeiro item</li>
+  <li>Segundo item</li>
+</ul>
+```
