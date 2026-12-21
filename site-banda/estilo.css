@@ -1,9 +1,17 @@
 body {
   background-color: #fdf6ec;
   color: #222222;
-  font-family: Arial, sans-serif;
+  font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
 }
 
 h1 {
   color: #c2185b;
+}
+h2 {
+  color:blueviolet;
+}
+
+footer {
+  background-color:darkblue;
+  color: #ffffff;
 }
