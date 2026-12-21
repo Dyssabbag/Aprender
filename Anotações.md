@@ -146,3 +146,20 @@ seletor {
   - `font-family`: fonte. Lista de opções separadas por vírgula; usa a primeira que o computador tiver. `sans-serif` = qualquer fonte sem "pezinho" (último recurso).
 - Cor em hexadecimal: `#RRGGBB`, quanto de vermelho, verde e azul (00 = nada, ff = máximo). `#000000` = preto, `#ffffff` = branco.
 - Herança: o que coloco no `body` (cor, fonte) passa para tudo que está dentro dele, a não ser que outra regra mude.
+
+## CSS: cores com nome
+
+- Além do hexadecimal, dá para usar nomes em inglês: `color: darkblue;`, `blueviolet`, `white`... (uns 140 nomes). Hexadecimal tem milhões de cores; nome é mais rápido.
+
+## CSS: espaçamento (modelo de caixa)
+
+- Para o CSS, toda tag é uma caixa. De dentro para fora:
+  - conteúdo (o texto, a imagem)
+  - `padding`: espaço DENTRO da caixa, entre o conteúdo e a borda. Pega a cor de fundo da caixa.
+  - borda
+  - `margin`: espaço FORA da caixa, que a afasta das outras. É sempre transparente.
+- Unidade `px` (pixel): `padding: 16px;`
+- Um lado só: `margin-top`, `margin-right`, `margin-bottom`, `margin-left` (e o mesmo para `padding-...`).
+- `padding: 16px;` = 16px nos quatro lados.
+- O navegador já coloca margens sozinho em várias tags (`body`, `h1`, `p`, `ul`...). Dá para ver e mudar com `margin: 0;`.
+- F12 → Elementos → clicar numa tag: o desenho da caixa mostra o conteúdo (azul), o padding (verde) e a margin (laranja).
