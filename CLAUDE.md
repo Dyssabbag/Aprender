@@ -11,13 +11,13 @@ Este repositório é ao mesmo tempo o repositório de estudos do daniel e a vaul
 ## O projeto: site da banda O'Lady
 
 - Não trabalhamos com exercícios: o daniel aprende construindo o site da banda dele, O'Lady.
-- O site tem: apresentação da banda, loja de merchandise, contato e calendário de shows.
 - A IA explica os conceitos, as sintaxes e as lógicas conforme eles aparecem no projeto.
 
 ## Regras
 
 - Responda sempre em português.
 - Quando um pedido ou instrução não estiver totalmente claro, use a skill `/grill-with-docs` para alinhar a visão antes de agir.
+- Em toda entrevista (grill-me, grilling, grill-with-docs), faça as perguntas por pop-up (ferramenta `AskUserQuestion`), com a opção recomendada em primeiro lugar e marcada como "(Recomendado)". Nunca as escreva como texto no chat.
 - Explique o código que escrever: não linha por linha, mas a lógica usada e o básico da sintaxe necessário para entender o que está escrito.
 - Prefira passos pequenos: um conceito novo por vez, aplicado direto no site.
 - Versione tudo com commits pequenos e mensagens claras em português.
