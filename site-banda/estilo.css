@@ -2,6 +2,7 @@ body {
   background-color: #fdf6ec;
   color: #222222;
   font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+  margin: 0;
 }
 
 h1 {
@@ -15,6 +16,8 @@ footer {
   background-color:darkblue;
   color: #ffffff;
   padding: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
 }
 
 section {
