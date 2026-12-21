@@ -43,3 +43,25 @@
   <li>Segundo item</li>
 </ul>
 ```
+
+## HTML: tabelas
+
+- `<table>`: a tabela inteira.
+- `<tr>`: uma linha (*table row*).
+- `<th>`: célula de cabeçalho (*table header*), fica em negrito e centralizada. Vai na primeira linha.
+- `<td>`: célula comum (*table data*).
+- A tabela é montada linha por linha: cada `<tr>` tem uma célula para cada coluna, na mesma ordem do cabeçalho.
+- Sem CSS a tabela não tem bordas.
+
+```html
+<table>
+  <tr>
+    <th>Data</th>
+    <th>Cidade</th>
+  </tr>
+  <tr>
+    <td>16/01/2027</td>
+    <td>São Paulo</td>
+  </tr>
+</table>
+```
