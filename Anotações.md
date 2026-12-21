@@ -122,3 +122,27 @@
   <footer>...</footer>
 </body>
 ```
+
+## CSS: o que é e como ligar
+
+- HTML diz O QUE é cada coisa; CSS diz COMO aparece (cor, tamanho, fonte, espaço).
+- O CSS fica num arquivo separado (`estilo.css`), ligado no `<head>` do HTML:
+  - `<link rel="stylesheet" href="estilo.css">`
+  - `rel="stylesheet"`: diz que o arquivo é uma folha de estilo. `href`: caminho do arquivo (igual ao `src` da imagem).
+- Regra CSS:
+
+```css
+seletor {
+  propriedade: valor;
+  outra-propriedade: valor;
+}
+```
+
+- Seletor: QUEM vai receber o estilo. Nome de uma tag (`body`, `h1`, `p`) pega todas as tags daquele tipo.
+- Cada linha `propriedade: valor;` termina com `;`. As chaves `{ }` juntam as linhas da regra (como em C).
+- Primeiras propriedades:
+  - `color`: cor do texto.
+  - `background-color`: cor do fundo.
+  - `font-family`: fonte. Lista de opções separadas por vírgula; usa a primeira que o computador tiver. `sans-serif` = qualquer fonte sem "pezinho" (último recurso).
+- Cor em hexadecimal: `#RRGGBB`, quanto de vermelho, verde e azul (00 = nada, ff = máximo). `#000000` = preto, `#ffffff` = branco.
+- Herança: o que coloco no `body` (cor, fonte) passa para tudo que está dentro dele, a não ser que outra regra mude.
