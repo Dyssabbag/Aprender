@@ -65,3 +65,21 @@
   </tr>
 </table>
 ```
+
+## HTML: menu e links para uma parte da página
+
+- `id="nome"`: dá um nome único a uma tag. Não pode repetir na mesma página.
+  - Ex.: `<h2 id="shows">Próximos shows</h2>`
+- Link para uma parte da mesma página: `<a href="#nome">`. O `#` quer dizer "procure o `id` com esse nome aqui na página".
+  - Ex.: `<a href="#shows">Shows</a>` pula até o `<h2 id="shows">`.
+- `<nav>`: a caixa que guarda o menu de navegação do site. Não muda a aparência, só diz o que aquele pedaço é.
+- Menu = `<nav>` com uma lista `<ul>` de links dentro.
+
+```html
+<nav>
+  <ul>
+    <li><a href="#inicio">Início</a></li>
+    <li><a href="#shows">Shows</a></li>
+  </ul>
+</nav>
+```
