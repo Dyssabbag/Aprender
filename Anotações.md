@@ -193,3 +193,14 @@ seletor {
 - `text-decoration: none;` → tira o sublinhado (dos links, por exemplo). `underline` coloca.
 - `list-style: none;` → tira as bolinhas ou os números de uma lista. Vai no `ul`/`ol`, não no `li`.
 - Posso escrever duas regras para a mesma tag (ex.: dois `h1 { }`): o navegador junta as duas. Se mudarem a mesma propriedade, vale a que vem depois. Melhor manter tudo de uma tag numa regra só.
+
+## CSS: bordas e cantos
+
+- `border: 1px solid #cccccc;` → borda em volta da caixa. Três valores, nesta ordem: largura, estilo, cor.
+  - Estilos: `solid` (linha), `dashed` (tracejado), `dotted` (pontilhado).
+  - Um lado só: `border-bottom`, `border-top`, `border-left`, `border-right`.
+- `border-radius: 8px;` → arredonda os cantos. Quanto maior, mais redondo.
+- `border-collapse: collapse;` (no `table`) → as bordas de células vizinhas viram uma linha só, em vez de duas linhas com espaço no meio.
+- Vários seletores na mesma regra, separados por vírgula: `th, td { }` = vale para os `th` E para os `td`.
+  - Cuidado: vírgula ≠ espaço. `footer a` = links dentro do footer; `footer, a` = o footer E todos os links.
+- Dois valores no padding/margin: `padding: 8px 16px;` → 8px em cima e embaixo, 16px nos lados.
