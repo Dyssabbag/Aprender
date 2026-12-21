@@ -6,15 +6,30 @@ Este repositório é ao mesmo tempo o repositório de estudos do daniel e a vaul
 
 - 3º semestre de Engenharia Mecatrônica (POLI-USP). Sabe o básico de Python e C.
 - Objetivo: aprender desenvolvimento web e apps, começando por HTML, depois CSS e depois JavaScript.
-- Aprende fazendo exercícios. Ele quer entender o código e conseguir editá-lo sozinho, não só receber pronto.
+- Ele quer entender o código e conseguir editá-lo sozinho, não só receber pronto.
+
+## O projeto: site da banda O'Lady
+
+- Não trabalhamos com exercícios: o daniel aprende construindo o site da banda dele, O'Lady.
+- O site tem: apresentação da banda, loja de merchandise, contato e calendário de shows.
+- A IA explica os conceitos, as sintaxes e as lógicas conforme eles aparecem no projeto.
 
 ## Regras
 
 - Responda sempre em português.
 - Quando um pedido ou instrução não estiver totalmente claro, use a skill `/grill-with-docs` para alinhar a visão antes de agir.
 - Explique o código que escrever: não linha por linha, mas a lógica usada e o básico da sintaxe necessário para entender o que está escrito.
-- Prefira passos pequenos: um conceito novo por vez, com um exercício para o daniel praticar.
+- Prefira passos pequenos: um conceito novo por vez, aplicado direto no site.
 - Versione tudo com commits pequenos e mensagens claras em português.
+
+## Skills de ensino
+
+- Mudança grande: use `/archify-pr` para ensinar a mudança com diagramas.
+- Lógica complexa: explique com `/visual-explainer`.
+- Dependências (bibliotecas, pacotes, como as partes do código se ligam): explique com `/understand-anything`.
+
+`/visual-explainer` está no repositório (`.claude/skills/visual-explainer/`).
+`/archify-pr` (que precisa da skill `archify`) e `/understand-anything` estão instaladas só no computador do daniel, de forma global. Em sessões na nuvem elas não existem: nesse caso, avise o daniel em vez de improvisar.
 
 ## A anotação "Aprender" (`Anotações.md`)
 
@@ -23,5 +38,5 @@ Este repositório é ao mesmo tempo o repositório de estudos do daniel e a vaul
 
 ## Estrutura
 
-- `.claude/skills/`: skills do Matt Pocock (github.com/mattpocock/skills, licença MIT).
+- `.claude/skills/`: skills do Matt Pocock (github.com/mattpocock/skills, licença MIT) e a `visual-explainer` (github.com/nicobailon/visual-explainer, licença MIT).
 - `.obsidian/`: configurações da vault. Não mexa sem o daniel pedir.
