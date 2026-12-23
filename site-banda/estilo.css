@@ -88,3 +88,21 @@ main {
   margin: 0 auto;
   padding: 0 16px;
 }
+
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  #integrantes ul {
+    flex-direction: column;
+  }
+
+  th, td {
+    padding: 4px 6px;
+  }
+}

@@ -225,3 +225,23 @@ seletor {
 - Empate (ex.: `header a` e `nav a`, os dois com 2 tags): vence a regra que aparece MAIS EMBAIXO no arquivo.
 - Para descobrir quem venceu: F12 → clicar na tag → aba Estilos. As regras perdedoras aparecem riscadas.
 - Ctrl +/- é zoom: aumenta tudo junto, inclusive os px. Para testar larguras de tela, mudar o tamanho da JANELA (ou F12 → ícone de celular).
+
+## CSS: site no celular
+
+- `<meta name="viewport" content="width=device-width, initial-scale=1">` no `<head>`: sem ela, o celular finge ter tela de computador (~980px) e mostra o site minúsculo. Com ela, usa a largura real da tela. Colocar em TODA página.
+- `img { max-width: 100%; }` → a imagem nunca fica mais larga que a caixa onde está (não "vaza" da tela).
+- Media query: regras que só valem em certas telas.
+
+```css
+@media (max-width: 600px) {
+  h1 {
+    font-size: 36px;
+  }
+}
+```
+
+  - `(max-width: 600px)` = "só se a tela tiver ATÉ 600px de largura".
+  - As regras de dentro vêm depois das normais, então vencem o empate ("a última vence").
+  - Colocar as media queries no FIM do arquivo.
+- `flex-direction: column;` → os filhos do flex ficam um embaixo do outro (o padrão é `row`, lado a lado).
+- Testar: F12 → ícone de celular (Ctrl+Shift+M) → escolher um aparelho.
