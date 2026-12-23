@@ -103,6 +103,7 @@ img {
 
   #integrantes ul, nav ul {
     flex-direction: column;
+    align-items: center;
   }
 
   th, td {
