@@ -216,3 +216,12 @@ seletor {
   - `margin: 0 auto;` → 0 em cima e embaixo, `auto` nos lados: o navegador divide o espaço que sobra igualmente entre esquerda e direita.
 - `text-align: center` centraliza o TEXTO dentro da caixa; `margin: 0 auto` centraliza a CAIXA dentro da página.
 - O `ul` já vem com `padding-left` (é o espaço das bolinhas). Sem bolinhas, tirar com `padding: 0`.
+
+## CSS: quando duas regras brigam
+
+- Se duas regras diferentes pegam a mesma tag e mudam a mesma propriedade, vence a mais ESPECÍFICA:
+  - `#id` > `.classe` > `tag`.
+  - Mais partes também contam: `nav a` (2 tags) vale mais que `a` (1 tag).
+- Empate (ex.: `header a` e `nav a`, os dois com 2 tags): vence a regra que aparece MAIS EMBAIXO no arquivo.
+- Para descobrir quem venceu: F12 → clicar na tag → aba Estilos. As regras perdedoras aparecem riscadas.
+- Ctrl +/- é zoom: aumenta tudo junto, inclusive os px. Para testar larguras de tela, mudar o tamanho da JANELA (ou F12 → ícone de celular).
