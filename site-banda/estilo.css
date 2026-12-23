@@ -32,10 +32,6 @@ section {
   margin-bottom: 48px;
 }
 
-footer a, header a {
-  color: #ffffff;
-}
-
 #sobre{
   text-align: center;
 }
@@ -57,6 +53,7 @@ th, td {
 
 th {
   background-color: #f1a9c2;
+  color: #371a1a;
 }
 
 #shows a{
@@ -72,6 +69,10 @@ nav a {
   color: #c2186b;
   text-decoration: none;
   font-weight: bold;
+}
+
+footer a, header a {
+  color: #ffffff;
 }
 
 nav ul, #integrantes ul {
