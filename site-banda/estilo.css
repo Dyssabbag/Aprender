@@ -56,6 +56,10 @@ th {
   color: #371a1a;
 }
 
+#shows {
+  overflow-x: auto;
+}
+
 #shows a{
   font-weight: bold;
 }

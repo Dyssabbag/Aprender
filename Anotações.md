@@ -245,3 +245,10 @@ seletor {
   - Colocar as media queries no FIM do arquivo.
 - `flex-direction: column;` → os filhos do flex ficam um embaixo do outro (o padrão é `row`, lado a lado).
 - Testar: F12 → ícone de celular (Ctrl+Shift+M) → escolher um aparelho.
+
+## CSS: conteúdo que vaza
+
+- Se algo fica mais largo que a tela (ex.: uma tabela grande no celular), a página inteira ganha rolagem para o lado e "sobra" uma faixa à direita. `header`/`footer` ficam com a largura da tela e parecem cortados.
+- `overflow-x: auto;` na caixa de fora → se o conteúdo não couber na largura, só ESSA caixa ganha barra de rolagem; o resto da página fica no lugar.
+  - `overflow-x` = horizontal; `overflow-y` = vertical; `auto` = barra só quando precisar.
+- Flex em coluna: `justify-content` passa a controlar o vertical; para centralizar na horizontal, usar `align-items: center;`.
