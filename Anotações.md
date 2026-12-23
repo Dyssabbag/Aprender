@@ -252,3 +252,13 @@ seletor {
 - `overflow-x: auto;` na caixa de fora → se o conteúdo não couber na largura, só ESSA caixa ganha barra de rolagem; o resto da página fica no lugar.
   - `overflow-x` = horizontal; `overflow-y` = vertical; `auto` = barra só quando precisar.
 - Flex em coluna: `justify-content` passa a controlar o vertical; para centralizar na horizontal, usar `align-items: center;`.
+
+## CSS: cartões com foto
+
+- Cartão = um `<li>` com a foto, o nome e os links dentro, cada um na sua tag (`<img>`, `<p>`, `<p>`), todos com a mesma classe (`class="cartao"`).
+- `width: 140px;` / `height: 120px;` → largura e altura fixas da caixa.
+- `object-fit: cover;` → a foto preenche a caixa toda sem ficar esticada; o que sobra é cortado (como "cortar para caber").
+- `border-radius: 50%;` → numa caixa quadrada, deixa a imagem redonda.
+- `flex-wrap: wrap;` → no flex, se os filhos não couberem numa linha, os que sobram descem para a linha de baixo (em vez de espremer todo mundo).
+- `margin: 4px 0;` → 4px em cima e embaixo, 0 nos lados (tira a margem grande que o `<p>` tem por padrão).
+- `alt` bom diz QUEM é e O QUE faz: `alt="Atlas, vocalista da O'Lady"`.

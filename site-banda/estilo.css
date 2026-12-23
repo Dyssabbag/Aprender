@@ -96,6 +96,26 @@ img {
   max-width: 100%;
 }
 
+#integrantes ul {
+  flex-wrap: wrap;
+}
+
+.cartao {
+  width: 140px;
+  text-align: center;
+}
+
+.cartao img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.cartao p {
+  margin: 4px 0;
+}
+
 @media (max-width: 600px) {
   h1 {
     font-size: 36px;
