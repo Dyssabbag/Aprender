@@ -10,8 +10,9 @@ Este repositório é ao mesmo tempo o repositório de estudos do daniel e a vaul
 
 ## O projeto: site da banda O'Lady
 
-- Não trabalhamos com exercícios: o daniel aprende construindo o site da banda dele, O'Lady.
+- Não trabalhamos com exercícios soltos: o daniel aprende construindo o site da banda dele, O'Lady.
 - A IA explica os conceitos, as sintaxes e as lógicas conforme eles aparecem no projeto.
+- Depois de cada sintaxe nova e antes de seguir para o próximo passo, dê exercícios curtos para o daniel provar que entendeu. Eles devem ser feitos no próprio site (ou em perguntas sobre o código dele). Corrija o que ele fizer, faça o commit e só então avance.
 
 ## Regras
 
