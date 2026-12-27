@@ -304,3 +304,16 @@ botaoLoja.addEventListener("click", function () {
   - `});` → `}` fecha a função, `)` fecha o `addEventListener(`, `;` termina.
 - `classList.add("escondida")` põe a classe; `classList.remove("escondida")` tira. Nome da classe SEM ponto. Se já tem (ou já não tem), nada muda e não dá erro.
 - Erro: `Cannot read properties of null` → tentei usar algo que o `getElementById` não achou. Quando dá erro, a função PARA naquela linha (o resto não roda).
+
+## JavaScript: carrinho da loja
+
+- `// texto` → comentário (igual ao C). O navegador ignora.
+- `elemento.textContent` → o texto entre a abertura e o fechamento da tag. `elemento.textContent = "Adicionado ✓";` troca esse texto.
+- `elemento.disabled = true;` → desativa o botão (fica cinza e não aceita clique).
+- `const` x `let`:
+  - `const` → não pode receber outro valor depois (tentar dá erro `Assignment to constant variable`).
+  - `let` → pode mudar. Usar para contadores: `let itensNoCarrinho = 0;`
+- `itensNoCarrinho = itensNoCarrinho + 1;` → calcula a direita e guarda na esquerda (igual ao C).
+- Variável que precisa "lembrar" entre cliques fica FORA da função. Se ficasse dentro, voltaria a 0 a cada clique.
+- `<span>` → caixa genérica DENTRO de uma linha de texto (a `<div>` é um bloco). Serve para o JS trocar só um pedaço: `🛒 Carrinho: <span id="contador-carrinho">0</span>`.
+- A conta fica numa variável do JS; a tela só mostra o resultado (`contadorCarrinho.textContent = itensNoCarrinho;`).
