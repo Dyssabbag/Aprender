@@ -22,10 +22,14 @@ botaoInicio.addEventListener("click", function () {
 
 // Loja: carrinho
 const comprarCamiseta = document.getElementById("comprar-camiseta");
+const contadorCarrinho = document.getElementById("contador-carrinho");
+
+let itensNoCarrinho = 0;
 
 comprarCamiseta.addEventListener("click", function () {
-    console.log(comprarCamiseta.textContent);
-    comprarCamiseta.textContent = "Adicionado ✓";
-    console.log(comprarCamiseta.textContent);
-    comprarCamiseta.disabled = true;
+  comprarCamiseta.textContent = "Adicionado ✓";
+  comprarCamiseta.disabled = true;
+
+  itensNoCarrinho = itensNoCarrinho + 1;
+  contadorCarrinho.textContent = itensNoCarrinho;
 });
