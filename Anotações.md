@@ -262,3 +262,10 @@ seletor {
 - `flex-wrap: wrap;` → no flex, se os filhos não couberem numa linha, os que sobram descem para a linha de baixo (em vez de espremer todo mundo).
 - `margin: 4px 0;` → 4px em cima e embaixo, 0 nos lados (tira a margem grande que o `<p>` tem por padrão).
 - `alt` bom diz QUEM é e O QUE faz: `alt="Atlas, vocalista da O'Lady"`.
+
+## HTML: preparando as abas (Início e Loja)
+
+- `<button>Texto</button>` → um botão. Sozinho não faz nada ao clicar: quem dá a ação é o JavaScript.
+- `<div>` → uma caixa "genérica", sem significado nenhum. Serve para agrupar várias tags e tratá-las como um bloco só (esconder, mostrar, estilizar).
+  - Diferente de `<section>`, que diz "isto é uma parte do conteúdo".
+- Abas = uma caixa para cada aba (`<div id="aba-inicio">`, `<div id="aba-loja">`), cada uma com um `id` para o JavaScript achar.
