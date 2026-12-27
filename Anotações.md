@@ -350,3 +350,35 @@ for (let i = 0; i < botoesComprar.length; i++) {
   - `lista.length` = tamanho; `lista[0]` = primeiro item (começa em 0, como no C).
   - `for` igual ao do C, só que `let i` no lugar de `int i`.
   - Vantagem: produto novo é só HTML, o JS acha o botão sozinho.
+
+## HTML: lista suspensa (`<select>`) — só para saber, não está no site
+
+- Caixinha que abre uma lista de opções para escolher UMA:
+
+```html
+<label for="qtd-camiseta">Quantidade:</label>
+<select id="qtd-camiseta">
+  <option value="0">0</option>
+  <option value="1" selected>1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+```
+
+  - `<select>` = a caixa; cada `<option>` = uma opção da lista.
+  - `value="..."` → o valor que o JS lê quando a opção é escolhida. O texto entre as tags é o que aparece na tela (podem ser diferentes, ex.: `<option value="2">Duas unidades</option>`).
+  - `selected` → a opção que já vem escolhida ao abrir a página.
+  - `<label for="qtd-camiseta">` → o texto que explica a caixa. O `for` tem o mesmo nome do `id` do `<select>`: clicar no texto abre a caixa (e ajuda leitores de tela).
+- No JS, para saber o que foi escolhido: o evento é `"change"` (mudou a escolha), não `"click"`, e o valor fica em `.value`:
+
+```js
+const qtdCamiseta = document.getElementById("qtd-camiseta");
+
+qtdCamiseta.addEventListener("change", function () {
+  console.log(qtdCamiseta.value);   // ex.: "3"
+});
+```
+
+  - Atenção: `.value` vem como TEXTO (`"3"`, com aspas). Para fazer conta, converter: `Number(qtdCamiseta.value)` → `3`.
