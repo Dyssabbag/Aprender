@@ -332,3 +332,21 @@ adicionarAoCarrinho(comprarBone);       // chamada: aqui "botao" vale comprarBon
   - Diferente do C: não diz o tipo do parâmetro nem do retorno.
   - No clique, embrulhar a chamada: `addEventListener("click", function () { adicionarAoCarrinho(comprarBone); });`. Sem o embrulho, os `()` rodariam a função NA HORA, sem clique.
 - Escopo: parâmetro ou variável criada dentro de uma função só existe DENTRO dela (como variável local no C). Fora → `ReferenceError: botao is not defined`.
+- Vários elementos de uma vez + laço:
+
+```js
+const botoesComprar = document.querySelectorAll(".produto button");
+
+for (let i = 0; i < botoesComprar.length; i++) {
+  const botao = botoesComprar[i];
+  botao.addEventListener("click", function () {
+    adicionarAoCarrinho(botao);
+  });
+}
+```
+
+  - `querySelectorAll("seletor de CSS")` → lista com TODAS as tags que combinam (aqui o `.` e o `#` voltam, porque é seletor de CSS).
+  - Seletor específico (`.produto button`, não só `button`) para não pegar outros botões (ex.: os das abas).
+  - `lista.length` = tamanho; `lista[0]` = primeiro item (começa em 0, como no C).
+  - `for` igual ao do C, só que `let i` no lugar de `int i`.
+  - Vantagem: produto novo é só HTML, o JS acha o botão sozinho.
