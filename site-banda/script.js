@@ -40,9 +40,5 @@ comprarCamiseta.addEventListener("click", function () {
 });
 
 comprarBone.addEventListener("click", function () {
-  comprarBone.textContent = "Adicionado ✓";
-  comprarBone.disabled = true;
-
-  itensNoCarrinho = itensNoCarrinho + 1;
-  contadorCarrinho.textContent = itensNoCarrinho;
+  adicionarAoCarrinho(comprarBone);
 });
