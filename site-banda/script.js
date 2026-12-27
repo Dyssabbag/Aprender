@@ -27,13 +27,18 @@ const contadorCarrinho = document.getElementById("contador-carrinho");
 
 let itensNoCarrinho = 0;
 
-comprarCamiseta.addEventListener("click", function () {
-  comprarCamiseta.textContent = "Adicionado ✓";
-  comprarCamiseta.disabled = true;
+function adicionarAoCarrinho(botao) {
+  botao.textContent = "Adicionado ✓";
+  botao.disabled = true;
 
   itensNoCarrinho = itensNoCarrinho + 1;
   contadorCarrinho.textContent = itensNoCarrinho;
+}
+
+comprarCamiseta.addEventListener("click", function () {
+  adicionarAoCarrinho(comprarCamiseta);
 });
+
 comprarBone.addEventListener("click", function () {
   comprarBone.textContent = "Adicionado ✓";
   comprarBone.disabled = true;
