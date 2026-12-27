@@ -8,10 +8,14 @@ botaoLoja.addEventListener("click", function () {
   abaInicio.classList.add("escondida");
   menu.classList.add("escondida");
   abaLoja.classList.remove("escondida");
+  botaoInicio.classList.remove("ativa");
+  botaoLoja.classList.add("ativa");
 });
 
 botaoInicio.addEventListener("click", function () {
   abaInicio.classList.remove("escondida");
   menu.classList.remove("escondida");
   abaLoja.classList.add("escondida");
+  botaoInicio.classList.add("ativa");
+  botaoLoja.classList.remove("ativa");
 });
