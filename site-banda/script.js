@@ -1,11 +1,13 @@
 const botaoLoja = document.getElementById("botao-loja");
-const abaLoja = document.getElementById("aba-loja");
 const botaoInicio = document.getElementById("botao-inicio");
+const abaLoja = document.getElementById("aba-loja");
+const abaInicio = document.getElementById("aba-inicio");
 
 botaoLoja.addEventListener("click", function () {
-  console.log("Clicou na Loja!");
-  console.log("Abrindo loja...");
+  abaInicio.classList.add("escondida");
+  abaLoja.classList.remove("escondida");
 });
+
 botaoInicio.addEventListener("click", function () {
-  console.log("Clicou na Início!");
+  console.log("Clicou no Início!");
 });
