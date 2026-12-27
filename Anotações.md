@@ -273,3 +273,11 @@ seletor {
 - `<div>` → uma caixa "genérica", sem significado nenhum. Serve para agrupar várias tags e tratá-las como um bloco só (esconder, mostrar, estilizar).
   - Diferente de `<section>`, que diz "isto é uma parte do conteúdo".
 - Abas = uma caixa para cada aba (`<div id="aba-inicio">`, `<div id="aba-loja">`), cada uma com um `id` para o JavaScript achar.
+## JavaScript: primeiros passos
+
+- Ligar o JS ao site, dentro do `<head>`: `<script src="script.js" defer></script>` (precisa fechar com `</script>`).
+  - `defer` → só roda o JS DEPOIS de o navegador ler o HTML inteiro. Sem ele, o JS não acha as tags que vêm depois.
+- `console.log("texto");` → escreve no Console (F12 → aba Console). É o `print` do Python / `printf` do C. Serve para testar.
+- O JS roda de cima para baixo, linha por linha.
+- `;` termina o comando (como no C). Sempre usar.
+- Tipos: `"Olá"` é texto (string); `2026` é número (`number`). No JS não há `int`/`float` separados: todo número é `number`.
