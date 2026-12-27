@@ -19,3 +19,10 @@ botaoInicio.addEventListener("click", function () {
   botaoInicio.classList.add("ativa");
   botaoLoja.classList.remove("ativa");
 });
+
+// Loja: carrinho
+const comprarCamiseta = document.getElementById("comprar-camiseta");
+
+comprarCamiseta.addEventListener("click", function () {
+  comprarCamiseta.textContent = "Adicionado ✓";
+});
