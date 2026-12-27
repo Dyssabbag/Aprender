@@ -317,3 +317,18 @@ botaoLoja.addEventListener("click", function () {
 - Variável que precisa "lembrar" entre cliques fica FORA da função. Se ficasse dentro, voltaria a 0 a cada clique.
 - `<span>` → caixa genérica DENTRO de uma linha de texto (a `<div>` é um bloco). Serve para o JS trocar só um pedaço: `🛒 Carrinho: <span id="contador-carrinho">0</span>`.
 - A conta fica numa variável do JS; a tela só mostra o resultado (`contadorCarrinho.textContent = itensNoCarrinho;`).
+- Função com nome e parâmetro (evita repetir código):
+
+```js
+function adicionarAoCarrinho(botao) {   // definição: não roda nada ainda
+  botao.textContent = "Adicionado ✓";
+  botao.disabled = true;
+}
+
+adicionarAoCarrinho(comprarBone);       // chamada: aqui "botao" vale comprarBone
+```
+
+  - O que muda entre os usos vira PARÂMETRO; o que se repete fica escrito UMA vez dentro da função.
+  - Diferente do C: não diz o tipo do parâmetro nem do retorno.
+  - No clique, embrulhar a chamada: `addEventListener("click", function () { adicionarAoCarrinho(comprarBone); });`. Sem o embrulho, os `()` rodariam a função NA HORA, sem clique.
+- Escopo: parâmetro ou variável criada dentro de uma função só existe DENTRO dela (como variável local no C). Fora → `ReferenceError: botao is not defined`.
