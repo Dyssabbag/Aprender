@@ -24,5 +24,8 @@ botaoInicio.addEventListener("click", function () {
 const comprarCamiseta = document.getElementById("comprar-camiseta");
 
 comprarCamiseta.addEventListener("click", function () {
-  comprarCamiseta.textContent = "Adicionado ✓";
+    console.log(comprarCamiseta.textContent);
+    comprarCamiseta.textContent = "Adicionado ✓";
+    console.log(comprarCamiseta.textContent);
+    comprarCamiseta.disabled = true;
 });
