@@ -120,6 +120,10 @@ img {
   font-weight: bold;
 }
 
+.escondida {
+  display: none;
+}
+
 @media (max-width: 600px) {
   h1 {
     font-size: 36px;
