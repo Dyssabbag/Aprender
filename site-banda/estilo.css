@@ -143,6 +143,12 @@ img {
   color: darkblue;
 }
 
+.quantidade {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .escondida {
   display: none;
 }

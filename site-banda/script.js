@@ -21,23 +21,31 @@ botaoInicio.addEventListener("click", function () {
 });
 
 // Loja: carrinho
-const botoesComprar = document.querySelectorAll(".produto button");
+const produtos = document.querySelectorAll(".produto");
 const contadorCarrinho = document.getElementById("contador-carrinho");
 
 let itensNoCarrinho = 0;
 
-function adicionarAoCarrinho(botao) {
-  botao.textContent = "Adicionado ✓";
-  botao.disabled = true;
-
-  itensNoCarrinho = itensNoCarrinho + 1;
+function mudarCarrinho(mudanca) {
+  itensNoCarrinho = itensNoCarrinho + mudanca;
   contadorCarrinho.textContent = itensNoCarrinho;
 }
 
-for (let i = 0; i < botoesComprar.length; i++) {
-  const botao = botoesComprar[i];
+for (let i = 0; i < produtos.length; i++) {
+  const produto = produtos[i];
+  const botaoComprar = produto.querySelector(".comprar");
+  const caixaQuantidade = produto.querySelector(".quantidade");
+  const numero = produto.querySelector(".numero");
 
-  botao.addEventListener("click", function () {
-    adicionarAoCarrinho(botao);
+  let quantidade = 0;
+
+  botaoComprar.addEventListener("click", function () {
+    quantidade = 1;
+    numero.textContent = quantidade;
+
+    botaoComprar.classList.add("escondida");
+    caixaQuantidade.classList.remove("escondida");
+
+    mudarCarrinho(1);
   });
 }
