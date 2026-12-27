@@ -1,4 +1,6 @@
 const botaoLoja = document.getElementById("botao-loja");
 const abaLoja = document.getElementById("aba-loja");
-console.log(botaoLoja);
-console.log(abaLoja);
+
+botaoLoja.addEventListener("click", function () {
+  console.log("Clicou na Loja!");
+});
