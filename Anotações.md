@@ -281,3 +281,26 @@ seletor {
 - O JS roda de cima para baixo, linha por linha.
 - `;` termina o comando (como no C). Sempre usar.
 - Tipos: `"Olá"` é texto (string); `2026` é número (`number`). No JS não há `int`/`float` separados: todo número é `number`.
+
+## JavaScript: abas Início e Loja
+
+- `const nome = valor;` → cria uma variável (um nome que guarda um valor). Não precisa dizer o tipo. `const` = esse nome não troca de valor depois.
+- Nomes de variável em camelCase (sem hífen): `botao-loja` no HTML vira `botaoLoja` no JS.
+- `document` → a página inteira, montada a partir do HTML.
+- `document.getElementById("botao-loja")` → pega a tag com esse `id`. Id entre aspas e SEM `#` (o nome da função já diz que é id).
+  - Se o id não existe (ou o arquivo não foi salvo!), devolve `null` = "nada, não achei".
+- O `.` acessa algo que pertence a outra coisa (como `struct` no C): `document.getElementById`, `botaoLoja.classList`.
+- Evento = algo que acontece na página (`"click"`, `"mouseover"` = mouse passou por cima...).
+
+```js
+botaoLoja.addEventListener("click", function () {
+  abaInicio.classList.add("escondida");
+  abaLoja.classList.remove("escondida");
+});
+```
+
+  - `addEventListener("click", function () { ... })` → "quando clicarem, rode este bloco". Roda a cada clique.
+  - `function () { ... }` → função sem nome, guardada para rodar depois.
+  - `});` → `}` fecha a função, `)` fecha o `addEventListener(`, `;` termina.
+- `classList.add("escondida")` põe a classe; `classList.remove("escondida")` tira. Nome da classe SEM ponto. Se já tem (ou já não tem), nada muda e não dá erro.
+- Erro: `Cannot read properties of null` → tentei usar algo que o `getElementById` não achou. Quando dá erro, a função PARA naquela linha (o resto não roda).
