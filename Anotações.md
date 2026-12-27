@@ -269,3 +269,7 @@ seletor {
 - `<div>` → uma caixa "genérica", sem significado nenhum. Serve para agrupar várias tags e tratá-las como um bloco só (esconder, mostrar, estilizar).
   - Diferente de `<section>`, que diz "isto é uma parte do conteúdo".
 - Abas = uma caixa para cada aba (`<div id="aba-inicio">`, `<div id="aba-loja">`), cada uma com um `id` para o JavaScript achar.
+- `id` x `class`:
+  - `id` → nome ÚNICO, só pode aparecer UMA vez na página. Usado para link (`href="#shows"`) e para o JavaScript achar UMA tag específica (ex.: `id="botao-loja"`).
+  - `class` → pode repetir em quantas tags quiser. Usado para dar o MESMO visual a várias coisas (ex.: todo produto da loja tem `class="produto"`, e um só estilo vale para todos).
+- O que é de uma aba tem que ficar DENTRO da caixa dela (ex.: produtos dentro de `<div id="aba-loja">`). Se ficar fora, aparece em todas as abas.
