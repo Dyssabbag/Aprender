@@ -21,8 +21,7 @@ botaoInicio.addEventListener("click", function () {
 });
 
 // Loja: carrinho
-const comprarCamiseta = document.getElementById("comprar-camiseta");
-const comprarBone = document.getElementById("comprar-bone");
+const botoesComprar = document.querySelectorAll(".produto button");
 const contadorCarrinho = document.getElementById("contador-carrinho");
 
 let itensNoCarrinho = 0;
@@ -35,10 +34,10 @@ function adicionarAoCarrinho(botao) {
   contadorCarrinho.textContent = itensNoCarrinho;
 }
 
-comprarCamiseta.addEventListener("click", function () {
-  adicionarAoCarrinho(comprarCamiseta);
-});
+for (let i = 0; i < botoesComprar.length; i++) {
+  const botao = botoesComprar[i];
 
-comprarBone.addEventListener("click", function () {
-  adicionarAoCarrinho(comprarBone);
-});
+  botao.addEventListener("click", function () {
+    adicionarAoCarrinho(botao);
+  });
+}
